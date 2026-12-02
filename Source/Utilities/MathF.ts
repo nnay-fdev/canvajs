@@ -54,17 +54,21 @@ export class MathF {
         return this.Floor(num);
     }
 
-    public static Pow    (num: number, power: number): number {
+    public static Pow    (num: number, power: number): number      {
         return num ** power;
     }
-    public static Square (num: number)               : number {
+    public static Square (num: number)               : number      {
         return this.Pow(num, 2);
     }
-    public static Sqrt   (num: number)               : number {
+    public static Sqrt   (num: number)               : number      {
         return Math.sqrt(num);
     }
 
-    public static Hypot  (...nums: number[])         : number {
+    public static Lerp   (a: number, b: number, t: number): number {
+        return (1 - t) * a + t * b;
+    }
+
+    public static Hypot  (...nums: number[])         : number      {
         return Math.hypot(...nums);
     }
 }
