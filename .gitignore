@@ -1,0 +1,22 @@
+# Node.js Library Folder
+node_modules/
+
+
+# Log Folder/Files
+logs
+*.log
+npm-debug.log*
+
+
+# NPM Cache
+.npm
+
+
+# Environment Variables (if exists)
+.env*
+
+
+# Editor Folder/Files
+.idea/
+.vscode/
+.vs/
