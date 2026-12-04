@@ -52,11 +52,11 @@ export class KeyCode {
     /**
      Left Side of Keyboard (and their right alternatives)
      */
-    public static readonly Tab     : string = 'Tab';
-    public static readonly Capslock: string = 'CapsLock';
-    public static readonly LeftShift : string = 'ShiftLeft';
-    public static readonly RightShift: string = 'ShiftRight';
-    public static readonly RightControl: string = 'ControlLeft';
+    public static readonly Tab         : string = 'Tab';
+    public static readonly Capslock    : string = 'CapsLock';
+    public static readonly LeftShift   : string = 'ShiftLeft';
+    public static readonly RightShift  : string = 'ShiftRight';
+    public static readonly RightControl: string = 'ControlRight';
     public static readonly LeftControl : string = 'ControlLeft';
     public static readonly Alt         : string = 'Alt';
 
