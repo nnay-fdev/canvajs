@@ -20,6 +20,10 @@ export class Vector2D {
         this.Y = y;
     }
 
+    public toString(): string {
+        return `Vector2D(${this.X}, ${this.Y})`;
+    }
+
     public static Lerp(a: Vector2D, b: Vector2D, t: number): Vector2D {
         return new Vector2D(MathF.Lerp(a.X, b.X, t), MathF.Lerp(a.Y, b.Y, t));
     }
