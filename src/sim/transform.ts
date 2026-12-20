@@ -5,8 +5,8 @@ export class Transform extends Component {
     private _position: Vector2 = Vector2.zero;
     private _scale   : Vector2 = Vector2.zero;
 
-    public get position()  : Vector2 | null  {
-        if (!this.enabled) return null;
+    public get position()  : Vector2  {
+        if (!this.enabled) throw 'Transform Is Disabled';
 
         return this._position;
     }
