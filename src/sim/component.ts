@@ -1,7 +1,10 @@
-import { GameObject } from './gameobject.ts';
+import { GameObject } from "./gameobject.ts";
+import type { Transform } from "./transform.ts";
 
 export class Component {
     private _isEnabled: boolean = true;
+
+    public get transform() : Transform { return this.attachedGameObject.transform; }
 
     public get enabled()  : boolean  { return this._isEnabled; }
     public set enabled(val: boolean) {
