@@ -1,5 +1,5 @@
 import { GameObject } from "./gameobject.ts";
-import type { Transform } from "./transform.ts";
+import { Transform  } from "./transform.ts";
 
 export class Component {
     private _isEnabled: boolean = true;
